@@ -1,0 +1,22 @@
+section,metric,value
+pretrained,SmolLM2-360M FineWeb bpb,0.928222
+pretrained,Qwen3-0.6B MMLU,0.525669
+pretrained,Qwen3-0.6B GSM8K,0.520000
+scoring,nanolm vs lm_eval abs diff raw,0.0000333
+scoring,char-normalized accuracy,0.663333
+scoring,token-normalized accuracy,0.623333
+scoring,prediction flips,76/300
+sft,r4 held-out answer NLL,1.321353
+sft,r16 held-out answer NLL,1.321083
+sft,r64 held-out answer NLL,1.320934
+alignment_tax,largest mean positive delta,0.011667 ARC-Easy
+dpo,beta0.05 reward accuracy,0.665
+dpo,beta0.10 reward accuracy,0.685
+dpo,beta0.50 reward accuracy,0.690
+dpo,beta0.05 reward margin,0.481846
+dpo,beta0.50 reward margin,1.341819
+architecture,Qwen3.5 32k KV GB,0.402653
+architecture,Qwen3 full 32k KV GB,3.758096
+architecture,Qwen3.5 262k KV GB,3.221225
+architecture,Qwen3 full 262k KV GB,30.064771
+architecture,KV cache reduction,9.33x

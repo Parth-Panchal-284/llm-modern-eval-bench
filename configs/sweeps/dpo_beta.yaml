@@ -1,0 +1,12 @@
+name: dpo_beta
+base: ../../../_deps/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/configs/part2/P3_dpo.yaml
+seeds: [1337, 42]
+common:
+  train.max_time_sec: 0
+runs:
+  - name: beta005
+    overrides: {train.dpo_beta: 0.05}
+  - name: beta010
+    overrides: {train.dpo_beta: 0.10}
+  - name: beta050
+    overrides: {train.dpo_beta: 0.50}

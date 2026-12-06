@@ -1,0 +1,16 @@
+name: alignment_tax
+out_dir: outputs/nanolm/benchmarks
+batch_size: 8
+device: auto
+models:
+  - {name: SFT-r16-s1337, hf: HuggingFaceTB/SmolLM2-360M, peft: outputs/nanolm/ft_sweeps/sft_lora_rank/r16_s1337/adapter, dtype: float32}
+  - {name: SFT-r16-s42, hf: HuggingFaceTB/SmolLM2-360M, peft: outputs/nanolm/ft_sweeps/sft_lora_rank/r16_s42/adapter, dtype: float32}
+task_groups:
+  knowledge:
+    tasks: [arc_easy, arc_challenge, hellaswag, mmlu]
+    num_fewshot: 0
+    limit: 300
+  math:
+    tasks: [gsm8k]
+    num_fewshot: 5
+    limit: 100

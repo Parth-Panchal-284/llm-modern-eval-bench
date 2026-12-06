@@ -1,0 +1,12 @@
+name: sft_lora_rank
+base: ../../../_deps/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/configs/part2/P2_sft_alpaca.yaml
+seeds: [1337, 42]
+common:
+  train.max_time_sec: 0
+runs:
+  - name: r4
+    overrides: {model.lora_r: 4}
+  - name: r16
+    overrides: {model.lora_r: 16}
+  - name: r64
+    overrides: {model.lora_r: 64}

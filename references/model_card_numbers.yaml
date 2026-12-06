@@ -1,0 +1,16 @@
+# Published values used only for comparison with our measured scores.
+# Source: HuggingFaceTB/SmolLM2-360M model card, Base Pre-Trained Model table.
+# The card states all evaluations are zero-shot unless stated otherwise and uses lighteval.
+source: https://huggingface.co/HuggingFaceTB/SmolLM2-360M
+models:
+  SmolLM2-360M:
+    hellaswag: 0.545
+    mmlu: 0.358
+    gsm8k_5shot: 0.032
+  Qwen2.5-0.5B:
+    hellaswag: 0.512
+    mmlu: 0.337
+    gsm8k_5shot: 0.334
+notes:
+  - ARC is published only as an average on the card, so it is not treated as directly comparable to separate ARC-Easy/ARC-Challenge scores.
+  - Our B2-style run uses lm-evaluation-harness; differences can reflect evaluator/scoring details even when nominal shot count matches.

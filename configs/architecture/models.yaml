@@ -1,0 +1,9 @@
+models:
+  hybrid:
+    name: Qwen/Qwen3.5-0.8B
+    config_file: config.json
+  full_attention:
+    name: Qwen/Qwen3-0.6B-Base
+    config_file: config.json
+contexts: [32768, 262144]
+dtype_bytes: 2

@@ -1,0 +1,17 @@
+name: eval_bpb_qwen25_05b
+seed: 1337
+device: auto
+precision: auto
+out_dir: outputs/nanolm/hw3_eval_bpb
+model:
+  name: "Qwen/Qwen2.5-0.5B"
+  dtype: auto
+  lora: false
+data:
+  format: golf_val
+  shard_dir: data/golf/fineweb10B_sp1024
+  shard_tokenizer: sp:data/golf/tokenizers/fineweb_1024_bpe.model
+  eval_docs: 200
+train:
+  method: eval_bpb
+  ctx_len: 1024

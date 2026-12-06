@@ -1,0 +1,10 @@
+model,architecture,component,parameters,parameters_M,share
+Qwen/Qwen3.5-0.8B,hybrid,embeddings,254279680,254.27968,0.3379612408527594
+Qwen/Qwen3.5-0.8B,hybrid,mlp,264241152,264.241152,0.3512009595665789
+Qwen/Qwen3.5-0.8B,hybrid,linear_attention,189778752,189.778752,0.25223353479683513
+Qwen/Qwen3.5-0.8B,hybrid,full_attention,44040192,44.040192,0.05853349326109648
+Qwen/Qwen3.5-0.8B,hybrid,norms,53248,0.053248,7.077152273012037e-05
+Qwen/Qwen3-0.6B-Base,full_attention,embeddings,155582464,155.582464,0.2610225398570643
+Qwen/Qwen3-0.6B-Base,full_attention,mlp,264241152,264.241152,0.4433205057724024
+Qwen/Qwen3-0.6B-Base,full_attention,full_attention,176160768,176.160768,0.29554700384826826
+Qwen/Qwen3-0.6B-Base,full_attention,norms,65536,0.065536,0.00010995052226498076

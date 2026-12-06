@@ -1,0 +1,7 @@
+name,seed,reward_acc,reward_margin,policy_prefers_chosen,train_time_sec,run_dir
+beta005,1337,0.66,0.46289188995957375,0.65,192.0,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/dpo_beta/beta005_s1337
+beta005,42,0.67,0.5007991132140159,0.67,190.4,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/dpo_beta/beta005_s42
+beta010,1337,0.67,0.6166431429982185,0.63,193.2,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/dpo_beta/beta010_s1337
+beta010,42,0.7,0.7150120103359222,0.65,192.6,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/dpo_beta/beta010_s42
+beta050,1337,0.69,1.2077256059646606,0.6,193.8,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/dpo_beta/beta050_s1337
+beta050,42,0.69,1.4759114408493041,0.62,193.8,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/dpo_beta/beta050_s42

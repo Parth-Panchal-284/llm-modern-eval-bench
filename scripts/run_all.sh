@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export USE_HUB_KERNELS=0
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT"; source scripts/env.sh
 bash scripts/run_01_eval.sh

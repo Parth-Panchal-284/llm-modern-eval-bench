@@ -1,0 +1,2 @@
+nanolm_acc,nanolm_acc_norm,lm_eval_acc,lm_eval_acc_norm,acc_raw,acc_norm_char,acc_norm_token,prediction_flips,flip_fraction,abs_diff_acc,abs_diff_acc_norm
+0.6833,0.6633,0.6833333333333333,0.6633333333333333,0.6833333333333333,0.6633333333333333,0.6233333333333333,76,0.25333333333333335,3.333333333332966e-05,3.333333333332966e-05

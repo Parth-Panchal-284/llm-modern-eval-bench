@@ -1,0 +1,5 @@
+model,architecture,context,full_attention_layers,linear_attention_layers,kv_heads,head_dim,kv_cache_bytes,kv_cache_GB,kv_cache_GiB,fixed_linear_state_bytes,fixed_linear_state_MB
+Qwen/Qwen3.5-0.8B,hybrid,32768,6,18,2,256,402653184,0.402653184,0.375,18874368,18.874368
+Qwen/Qwen3.5-0.8B,hybrid,262144,6,18,2,256,3221225472,3.221225472,3.0,18874368,18.874368
+Qwen/Qwen3-0.6B-Base,full_attention,32768,28,0,8,128,3758096384,3.758096384,3.5,0,0.0
+Qwen/Qwen3-0.6B-Base,full_attention,262144,28,0,8,128,30064771072,30.064771072,28.0,0,0.0

@@ -1,0 +1,7 @@
+name,seed,params,trainable_params,before_nll,after_nll,train_time_sec,run_dir
+r16,1337,370504640,8683520,1.556769928106681,1.3206882962766675,303.8,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/sft_lora_rank/r16_s1337
+r16,42,370504640,8683520,1.556769986493088,1.3214769641984805,304.6,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/sft_lora_rank/r16_s42
+r4,1337,363992000,2170880,1.5567698953533307,1.3207296630460639,305.0,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/sft_lora_rank/r4_s1337
+r4,42,363992000,2170880,1.5567699238345047,1.3219758788948575,304.9,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/sft_lora_rank/r4_s42
+r64,1337,396555200,34734080,1.5567699751006183,1.320700938357853,310.1,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/sft_lora_rank/r64_s1337
+r64,42,396555200,34734080,1.5567700235186144,1.321167588868099,305.2,/fs/atipa/home/018333965/cmpe258_llm_modern/llm-modern-eval-bench/outputs/nanolm/ft_sweeps/sft_lora_rank/r64_s42
